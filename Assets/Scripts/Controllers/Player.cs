@@ -8,7 +8,9 @@ public class Player : MonoBehaviour
     public GameObject bombPrefab;
     public List<Transform> asteroidTransforms;
     public float speed = 1f;
-   
+
+    public List<float> angles = new List<float>(); 
+
     public float Accelerationtime = 1.0f;
     public float Maxspeed = 1f;
     private Vector3 Velocity;
